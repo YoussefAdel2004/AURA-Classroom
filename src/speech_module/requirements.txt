@@ -1,0 +1,11 @@
+# Speech module dependencies
+fastapi==0.136.0
+pydantic==2.10.3
+uvicorn[standard]
+python-multipart
+numpy>=2.0,<3.0
+openai-whisper
+noisereduce
+sounddevice
+soundfile
+scipy
